@@ -5,7 +5,7 @@ Exercícios e anotações dos meus estudos de JavaScript, seguindo o curso do pr
 ## Progresso
 
 - [x] Módulo A — Conhecendo o JavaScript (aulas 1 a 4)
-- [ ] Módulo B — Comandos básicos do JavaScript (aula 5 concluída)
+- [ ] Módulo B — Comandos básicos do JavaScript (aulas 5 e 6 concluídas)
 - [ ] Módulo C — Entendendo o DOM
 - [ ] Módulo D — Condições em JavaScript
 - [ ] Módulo E — Repetições em JavaScript
